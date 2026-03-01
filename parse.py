@@ -45,7 +45,7 @@ def readfile(filename):
     units = []
     properties = []
     
-    with open(filename) as f:
+    with open(filename, encoding='utf-8') as f:
         properties = f.readline().strip().split(',')
         for line in f:
             if not line.strip():
